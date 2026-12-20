@@ -1,0 +1,55 @@
+# Additional generated STM32 files
+*.cyclo
+
+# IDE workspace-specific files
+.metadata/
+
+# Python environment configuration
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+
+# STM32 build outputs
+Debug/
+Release/
+*.o
+*.elf
+*.map
+*.d
+*.su
+*.list
+
+# Local debugger configuration
+*.launch
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+
+# Automatically generated test reports
+Reports/
+Test_Reports/
+
+# LTspice generated files
+*.raw
+*.log
+*.net
+
+# Local environment configuration
+.env
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+
+# macOS temporary files
+.DS_Store

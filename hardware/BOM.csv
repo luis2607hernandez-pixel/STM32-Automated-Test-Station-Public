@@ -1,0 +1,15 @@
+﻿System,Reference,Description,Value / specification,Quantity,Manufacturer,Part number,Supplier URL,Notes
+Instrument,MCU1,Development board,STM32G474RE,1,STMicroelectronics,NUCLEO-G474RE,,
+Instrument,U1/U2,Dual operational amplifier,SOIC-8,1,Texas Instruments,TLV9062IDR,https://www.digikey.com/en/products/detail/texas-instruments/TLV9062IDR/7364940,Two channels in one IC
+Instrument,R5,Precision shunt,"1 ohm, 5 W, 0.1%",1,Riedon / Bourns,UT5-1RB3,https://www.digikey.com/en/products/detail/riedon-products-by-bourns/ut5-1rb3/25651427,Specifications supplied by user / prior project notes
+Instrument,R1 R2 R3,Resistor,100 ohm,3,Generic,,,Tolerance and rating unverified
+Instrument,R7 R8 R10 R11,Resistor,1 kohm,4,Generic,,,Tolerance and rating unverified
+Instrument,R6 R9,Resistor,100 kohm,2,Generic,,,Tolerance and rating unverified
+Instrument,C1 C2 C3,Capacitor,104 pF (simulation),3,Generic,,,Confirm actual capacitance; marking 104 normally means 100 nF
+Instrument,C5,Capacitor,10 uF,1,Generic,,,Type and voltage rating unverified
+DUT,R4,Resistor,1 kohm,1,Generic,,,RC test
+DUT,C4,Capacitor,100 nF (simulation),1,Generic,,,Previous sweep used nominal 1 uF; confirm physical part
+DUT,Alternative DC DUT,Resistor,1 kohm,2,Generic,,,Alternative to RC DUT; not additional permanent circuitry
+Assembly,-,Breadboard,Solderless,1,Generic,,,Quantity assumed
+Assembly,-,Jumper wires,Assorted,,Generic,,,Quantity unspecified
+Assembly,-,SOIC-8 breakout adapter,If used,,Generic,,,Confirm actual mounting method
